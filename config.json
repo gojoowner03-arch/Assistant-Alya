@@ -13,7 +13,7 @@
   "EMAIL": "Facebook number/ID",
   "PASSWORD": "Facebook password",
   "OTPKEY": "Facebook 2FA Secret Key",
-  "BOTNAME": "𝐒𝐇𝐀𝐇𝐀𝐃𝐀𝐓 𝐂𝐇𝐀𝐓 𝐁𝐎𝐓",
+  "BOTNAME": "Assistant Alya",
   "PREFIX": "/",
   "usePrefix": false,
   "reactUnsend": [
@@ -23,8 +23,8 @@
     "😠"
   ],
   "ADMINBOT": [
-    "100044713412032",
-    "100004225532317",
+    "138612004672011",
+    "1517787326886721",
     "100044713412032"
   ],
   "DEVELOPER": [
